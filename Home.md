@@ -1,3 +1,3 @@
 Welcome to the mds-dept wiki!  Long live this wiki!
 
-* First page
+* [Rules](https://github.com/UMiamiLibraries/mds-dept/wiki/Rules)
