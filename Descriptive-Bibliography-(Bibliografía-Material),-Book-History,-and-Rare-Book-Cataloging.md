@@ -5,7 +5,7 @@ We're very far from the Rare Book School at the University of Virginia, but I'm 
 
 ## Top-Level Sequence / Topics  
 1) Descriptive Bibliography: [https://rarebookschool.org/courses/general/g10/reading-list/](https://rarebookschool.org/courses/general/g10/reading-list/)  
-           We can begin with Philip Gaskell's _A New Introduction to Bibliography_ and Terry Belanger's very useful essay on the basic definition is [here](https://bibsocamer.org/publications/bibliography-defined/)  
+           We can begin with Philip Gaskell's _A New Introduction to Bibliography_ and Terry Belanger's very useful essay on the basic definition, which is [here](https://bibsocamer.org/publications/bibliography-defined/)  
 2) Maps, Atlases, and other Cartographic materials  
 3) Graphic Materials  
 4) Realia  
