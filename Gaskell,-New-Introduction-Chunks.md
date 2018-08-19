@@ -1,0 +1,8 @@
+1) "Introduction" and "Book Production: The Hand-Press Period 1500-1800: Printing type; Composition"  
+2) "Book Production: The Hand-Press Period 1500-1800: Paper; Imposition; Presswork"  
+3) "Book Production: The Hand-Press Period 1500-1800: The Warehouse; Binding"  
+4) "Book Production: The Hand-Press Period 1500-1800: Decoration and Illustration; Patterns of Production"  
+5) "Book Production: The Machine-Press Period 1800-1950: Introduction; Survival and Change; Plates; Type 1800-1875"
+6) "Book Production: The Machine-Press Period 1800-1950: Paper in the Machine-press Period; Edition Binding; Printing Machines"  
+7) "Book Production: The Machine-Press Period 1800-1950: Processes of Reproduction; Mechanical Composition, and Type 1875-1950; Printing Practice in the Machine-press Period"  
+8) "Bibliographical Applications: Identification; Bibliographical description"   
